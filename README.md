@@ -1,7 +1,6 @@
 # Smart Course Scheduler — Hệ thống Lập Thời khóa biểu Cá nhân Thông minh
 
-Đồ án **Project 1** — Học kỳ 2026.1  
-Sinh viên thực hiện: **Bùi Hoàng Dũng** (MSSV: **202416458**)
+
 
 ## Tính năng chính
 - **Quản lý dữ liệu 3 cấp (Master–Detail)**: Học phần → Lớp học phần → Buổi học, lưu tự động vào `schedule_data.json`.
