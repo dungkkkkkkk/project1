@@ -3,9 +3,6 @@
 Đồ án **Project 1** — Học kỳ 2026.1  
 Sinh viên thực hiện: **Bùi Hoàng Dũng** (MSSV: **202416458**)
 
-## Tải bản đóng gói (chạy trực tiếp trên Windows)
-Tải file **`SmartCourseScheduler_App.zip`** tại mục **[Releases (v1.0.0)](https://github.com/dungkkkkkkk/project1/releases/tag/v1.0.0)**, giải nén và chạy `SmartCourseScheduler.exe` (không cần cài Python).
-
 ## Tính năng chính
 - **Quản lý dữ liệu 3 cấp (Master–Detail)**: Học phần → Lớp học phần → Buổi học, lưu tự động vào `schedule_data.json`.
 - **Nhập / Xuất Excel (`.xlsx`) & CSV (`.csv`) hai chiều**: Đọc/ghi trực tiếp OpenXML 3 sheet (`HocPhan`, `LopHocPhan`, `BuoiHoc`) không cần Microsoft Excel.
@@ -14,15 +11,19 @@ Tải file **`SmartCourseScheduler_App.zip`** tại mục **[Releases (v1.0.0)](
 - **Quản lý TKB đã lưu & Đổi lớp chống trùng tức thời**.
 - **Kết xuất thời khóa biểu chất lượng cao**: Ảnh PNG (200 DPI) và PDF vector tiếng Việt.
 
-## Cách chạy từ mã nguồn
-Yêu cầu: Python 3.10+ và `PyMuPDF` (cho chức năng xuất PNG/PDF):
+## Cách chạy ứng dụng
+### Cách 1: Chạy trực tiếp bản đóng gói (Windows)
+Giải nén file **`SmartCourseScheduler_App.zip`** và chạy **`SmartCourseScheduler.exe`** (không cần cài Python).
+
+### Cách 2: Chạy từ mã nguồn Python
+Yêu cầu Python 3.10+ và `PyMuPDF`:
 
 ```bash
 pip install pymupdf
 python smart_course_scheduler.py
 ```
 
-## Cấu trúc chính
+## Cấu trúc repository
 - `smart_course_scheduler.py` — Mã nguồn chính của ứng dụng.
-- `TKB20262_Demo.xlsx`, `TKB20262-FULL.xlsx`, `danh_muc_hoc_phan.csv`, `schedule_data.json` — Bộ dữ liệu mẫu.
-- `SmartCourseScheduler_App/` — Hướng dẫn sử dụng và dữ liệu mẫu đóng gói.
+- `SmartCourseScheduler_App.zip` — Bản đóng gói chạy độc lập trên Windows.
+- `README.md` — Tài liệu hướng dẫn sử dụng.
